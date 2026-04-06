@@ -1,0 +1,21 @@
+import java.util.HashSet;
+import java.util.Random;
+
+public class UniqueSeries {
+    public static void main(String[] args) {
+        HashSet<Integer> set = new HashSet<>();
+        Random r = new Random();
+
+        int n = 10;  
+
+        while (set.size() < n) {
+            int num = r.nextInt(100); 
+            set.add(num);
+        }
+
+        System.out.println("Unique Number Series:");
+        for (int i : set) {
+            System.out.print(i + " ");
+        }
+    }
+}
